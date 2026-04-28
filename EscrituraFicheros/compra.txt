@@ -1,0 +1,3 @@
+agua: 5
+leche: 2
+manzanas: 4
